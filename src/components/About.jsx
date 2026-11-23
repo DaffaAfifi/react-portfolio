@@ -31,21 +31,21 @@ const About = () => {
           </h1>
 
           <h3 className="text-center text-xl font-light text-sky-300 md:text-left md:text-2xl lg:text-3xl">
-            System Analyst
+            System Analyst & Project Delivery
           </h3>
 
           <p className="max-w-xl text-center text-sm leading-7 text-slate-400 md:text-left sm:text-base">
-            An IT professional bridging business needs and technical solutions
-            through system analysis, requirements engineering, and system
-            integration. Combines analytical thinking with hands-on development
-            experience to turn complex requirements into practical solutions.
+            Bridging business needs and technical execution — from requirements
+            engineering and UML modeling to API/database discussions, UAT, and
+            deployment coordination. Turning complex requirements into
+            structured specifications and shipped software.
           </p>
 
           <div className="flex flex-wrap justify-center gap-2 md:justify-start">
             {[
               "Requirements Engineering",
-              "Software Development",
-              "Database & Data Modeling",
+              "System & Process Modeling",
+              "Project Delivery",
             ].map((skill) => (
               <span
                 key={skill}

@@ -140,7 +140,7 @@ export const projectData = [
       category: "SYSTEM ANALYSIS CASE STUDY",
       status: "On Production",
       period: "2025 – Present",
-      role: "System Analyst, Database Engineer",
+      role: "Project Lead, System Analyst",
 
       metadata: [
         ["Team", "Cross-functional team"],
@@ -320,7 +320,7 @@ export const projectData = [
       category: "SYSTEM ANALYSIS CASE STUDY",
       status: "In Progress",
       period: "2026 – Present",
-      role: "System Analyst, Database Engineer",
+      role: "Project Lead, System Analyst",
 
       metadata: [
         ["Team", "Cross-functional team"],
@@ -490,7 +490,7 @@ export const projectData = [
       category: "SYSTEM ANALYSIS CASE STUDY",
       status: "On Production",
       period: "2026",
-      role: "System Analyst",
+      role: "Project Lead, System Analyst",
 
       metadata: [
         ["Team", "Cross-functional team"],
@@ -662,7 +662,7 @@ export const projectData = [
       period: "2025 – 2026",
 
       metadata: [
-        ["Role", "System Analyst"],
+        ["Role", "Project Lead, System Analyst"],
         ["Team", "Cross-functional team"],
         [
           "Tools",
@@ -859,7 +859,7 @@ export const projectData = [
       category: "Web Application",
       status: "On Production",
       period: "2025 - 2026",
-      role: "System Analyst",
+      role: "Project Lead, System Analyst",
       metadata: [
         ["Team", "Cross-functional team"],
         [
@@ -1057,7 +1057,7 @@ export const projectData = [
       category: "Web Application",
       status: "On Production",
       period: "2025 – 2026",
-      role: "System Analyst",
+      role: "Project Lead, System Analyst",
 
       metadata: [
         ["Team", "Cross-functional team"],
@@ -1262,7 +1262,7 @@ export const projectData = [
       category: "E-commerce Platform",
       status: "Personal Project - On Production",
       period: "2026",
-      role: "System Analyst, Full-Stack Developer",
+      role: "Project Lead, System Analyst, Full-Stack Developer",
       metadata: [
         ["Team", "Individual Project"],
         [
@@ -1377,7 +1377,7 @@ export const projectData = [
       category: "Smart Tourism & Data Analytics",
       status: "On Production - Research Project",
       period: "2024 – 2025",
-      role: "System Analyst, Full-Stack Developer",
+      role: "Project Lead, System Analyst, Full-Stack Developer",
       metadata: [
         ["Team", "Cross-functional team"],
         [
@@ -1457,7 +1457,7 @@ export const projectData = [
       category: "Government Information System",
       status: "On Production - Semester Project",
       period: "2024",
-      role: "System Analyst, Full-Stack Developer",
+      role: "Project Lead, System Analyst, Full-Stack Developer",
       metadata: [
         ["Team", "Cross-functional team"],
         ["Tools", "System Development, Data Management, Excel Reporting"],
@@ -1533,7 +1533,7 @@ export const projectData = [
       category: "E-commerce Management System",
       status: "On Archive - Semester Project",
       period: "2024",
-      role: "System Analyst, Full-Stack Developer",
+      role: "Project Lead, System Analyst, Full-Stack Developer",
       metadata: [
         ["Team", "Cross-functional team"],
         ["Tools", "System Development, Database Management, Reporting"],
@@ -1663,7 +1663,7 @@ export const projectData = [
       category: "AI & Smart Home",
       status: "Completed",
       period: "2024",
-      role: "System Analyst, Full-Stack Developer",
+      role: "Project Lead, System Analyst, Full-Stack Developer",
       metadata: [
         ["Team", "Individual Project"],
         ["Tools", "Golang, Gin, Hugging Face"],
@@ -1737,7 +1737,7 @@ export const projectData = [
       category: "Productivity Application",
       status: "Completed",
       period: "2024",
-      role: "System Analyst, Full-Stack Developer",
+      role: "Project Lead, System Analyst, Full-Stack Developer",
       metadata: [
         ["Team", "Individual Project"],
         ["Tools", "Golang, Gin, PostgreSQL, Bootstrap"],
@@ -1812,7 +1812,7 @@ export const projectData = [
       category: "Backend Development",
       status: "Completed",
       period: "2024",
-      role: "System Analyst, Full-Stack Developer",
+      role: "Project Lead, System Analyst, Full-Stack Developer",
       metadata: [
         ["Team", "Individual Project"],
         ["Tools", "Golang, Gin, PostgreSQL"],
@@ -1893,7 +1893,7 @@ export const projectData = [
       category: "Desktop Information System",
       status: "Completed - Semester Project",
       period: "2023",
-      role: "System Analyst, Full-Stack Developer",
+      role: "Project Lead, System Analyst, Full-Stack Developer",
       metadata: [
         ["Team", "Individual Project"],
         ["Tools", "Java, NetBeans"],
@@ -1948,7 +1948,7 @@ export const projectData = [
       category: "Virtual Reality & Rehabilitation",
       status: "Completed - Semester Project",
       period: "2024",
-      role: "System Analyst, Full-Stack Developer",
+      role: "Project Lead, System Analyst, Full-Stack Developer",
       metadata: [
         ["Team", "Cross-functional team"],
         ["Tools", "VR Simulation"],

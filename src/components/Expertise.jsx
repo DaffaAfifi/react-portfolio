@@ -8,11 +8,11 @@ const expertiseAreas = [
       "Translating business requirements into clear system specifications and technical solutions.",
     skills: [
       "Requirements & Process Analysis",
-      "Functional Requirements",
-      "System Documentation",
+      "UML & System Modeling (Use Case, Activity, DFD, ERD)",
+      "System Documentation (BRD, SRS)",
       "API & Integration",
       "Database & Data Modeling",
-      "User Acceptance Testing",
+      "UAT & Test Scenarios",
     ],
   },
   {
@@ -22,11 +22,11 @@ const expertiseAreas = [
       "Coordinating stakeholders, documentation, and delivery across business and technical teams.",
     skills: [
       "Stakeholder Communication",
-      "Project Documentation",
+      "Project Documentation & WBS",
       "Progress Tracking",
       "Task & Issue Coordination",
-      "Cross-functional Collaboration",
-      "Testing & Delivery Support",
+      "Change Management",
+      "Agile/Scrum Delivery",
     ],
   },
 ];
