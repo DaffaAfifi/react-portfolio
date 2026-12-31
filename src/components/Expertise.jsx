@@ -10,23 +10,37 @@ const expertiseAreas = [
       "Requirements & Process Analysis",
       "UML & System Modeling (Use Case, Activity, DFD, ERD)",
       "System Documentation (BRD, SRS)",
-      "API & Integration",
-      "Database & Data Modeling",
+      "API Documentation",
+      "Mockups & Interface Review",
       "UAT & Test Scenarios",
     ],
   },
   {
     number: "02",
-    title: "Project Coordination",
+    title: "Data & Database",
     description:
-      "Coordinating stakeholders, documentation, and delivery across business and technical teams.",
+      "Making sure the numbers in a system can be trusted, from legacy migration to dashboards.",
+    skills: [
+      "SQL Server & Stored Procedures",
+      "ETL & Data Migration",
+      "Data Mapping & Cleansing",
+      "Data Reconciliation & Validation",
+      "Database Design & Modeling",
+      "AI-Assisted Query Tuning",
+    ],
+  },
+  {
+    number: "03",
+    title: "Delivery & Coordination",
+    description:
+      "Keeping clients, developers, and documentation aligned from requirements to production.",
     skills: [
       "Stakeholder Communication",
-      "Project Documentation & WBS",
+      "Developer Briefing",
       "Progress Tracking",
       "Task & Issue Coordination",
-      "Change Management",
       "Agile/Scrum Delivery",
+      "Deployment Support",
     ],
   },
 ];
@@ -56,7 +70,7 @@ const Expertise = () => {
       </motion.div>
 
       <div className="mt-14 border-t border-slate-700/60 sm:mt-20">
-        <div className="grid grid-cols-1 lg:grid-cols-2 lg:divide-x lg:divide-slate-700/60">
+        <div className="grid grid-cols-1 lg:grid-cols-3 lg:divide-x lg:divide-slate-700/60">
           {expertiseAreas.map((area, index) => (
             <motion.article
               key={area.title}
@@ -66,8 +80,8 @@ const Expertise = () => {
               transition={{ duration: 0.6, delay: index * 0.1 }}
               className={`py-10 sm:py-12 ${
                 index === 0
-                  ? "lg:pr-14"
-                  : "border-t border-slate-700/60 lg:border-t-0 lg:pl-14"
+                  ? "lg:pr-10"
+                  : "border-t border-slate-700/60 lg:border-t-0 lg:px-10"
               }`}
             >
               <div className="flex items-baseline gap-4">
@@ -81,7 +95,7 @@ const Expertise = () => {
               <p className="mt-5 max-w-md text-sm leading-7 text-slate-400 sm:text-base">
                 {area.description}
               </p>
-              <ul className="mt-8 grid grid-cols-1 gap-x-8 gap-y-3 sm:grid-cols-2">
+              <ul className="mt-8 grid grid-cols-1 gap-y-3">
                 {area.skills.map((skill) => (
                   <li
                     key={skill}

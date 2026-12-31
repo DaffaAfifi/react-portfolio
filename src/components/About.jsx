@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { BiLogoGithub, BiLogoLinkedin, BiLogoYoutube } from "react-icons/bi";
-import image from "../../public/me2.png";
+import image from "../../public/me.png";
 
 const About = () => {
   return (
@@ -22,30 +22,30 @@ const About = () => {
           transition={{ duration: 0.8, delay: 0.4 }}
           className="flex max-w-2xl flex-col items-center justify-center gap-4 md:items-start"
         >
-          {/* <span className="rounded-full border border-slate-700 bg-slate-900/60 px-3 py-1 text-xs text-slate-300 sm:text-sm">
-            Open to Opportunities
-          </span> */}
+          <span className="rounded-full border border-slate-700 bg-slate-900/60 px-3 py-1 text-xs text-slate-300 sm:text-sm">
+            Open to remote and Jakarta-based roles
+          </span>
 
           <h1 className="text-center text-5xl font-semibold tracking-tight bg-gradient-to-r from-blue-600 via-sky-500 to-blue-400 text-transparent bg-clip-text md:text-left md:text-6xl lg:text-7xl">
             Daffa Afifi
           </h1>
 
           <h3 className="text-center text-xl font-light text-sky-300 md:text-left md:text-2xl lg:text-3xl">
-            System Analyst & Project Delivery
+            System Analyst with a data focus
           </h3>
 
           <p className="max-w-xl text-center text-sm leading-7 text-slate-400 md:text-left sm:text-base">
-            Bridging business needs and technical execution — from requirements
-            engineering and UML modeling to API/database discussions, UAT, and
-            deployment coordination. Turning complex requirements into
-            structured specifications and shipped software.
+            I turn business needs into specifications, then follow them into the
+            data: SQL, legacy migration, and reconciliation. Main PIC on systems
+            from requirements to production, working with small teams of
+            developers.
           </p>
 
           <div className="flex flex-wrap justify-center gap-2 md:justify-start">
             {[
-              "Requirements Engineering",
-              "System & Process Modeling",
-              "Project Delivery",
+              "Requirements & Process Analysis",
+              "SQL & Data Migration",
+              "Data Reconciliation",
             ].map((skill) => (
               <span
                 key={skill}

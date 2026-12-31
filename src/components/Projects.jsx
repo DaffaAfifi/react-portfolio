@@ -5,6 +5,14 @@ import Slider from "react-slick";
 import { projectData } from "../projectData.js";
 import { getProjectSlug } from "../projectSlug.js";
 
+const FEATURED_IDS = [1, 5, 2, 3, 4, 6];
+const featured = FEATURED_IDS.map((id) =>
+  projectData.find((project) => project.id === id),
+).filter(Boolean);
+const others = projectData.filter(
+  (project) => !FEATURED_IDS.includes(project.id),
+);
+
 const Projects = () => {
   const sliderRef = useRef(null);
   const [currentSlide, setCurrentSlide] = useState(0);
@@ -73,7 +81,7 @@ const Projects = () => {
             type="button"
             aria-label="Next projects"
             onClick={() => sliderRef.current?.slickNext()}
-            disabled={currentSlide >= projectData.length - 2}
+            disabled={currentSlide >= featured.length - 2}
             className="rounded-full border border-slate-700 p-2 text-slate-300 transition-colors hover:border-sky-400 hover:text-sky-400 disabled:cursor-not-allowed disabled:opacity-30"
           >
             <BiChevronRight aria-hidden="true" className="text-2xl" />
@@ -89,7 +97,7 @@ const Projects = () => {
         className="project-carousel mt-12 sm:mt-16"
       >
         <Slider ref={sliderRef} {...sliderSettings}>
-          {projectData.map((project) => {
+          {featured.map((project) => {
             const cardContent = (
               <>
                 <img
@@ -132,7 +140,7 @@ const Projects = () => {
 
       <div className="mt-8 flex items-center justify-between">
         <div className="flex gap-2" aria-label="Project pagination">
-          {projectData.map((project, index) => (
+          {featured.map((project, index) => (
             <button
               key={project.id}
               type="button"
@@ -149,8 +157,27 @@ const Projects = () => {
         </div>
         <span className="text-xs tabular-nums text-slate-500">
           {String(currentSlide + 1).padStart(2, "0")} /{" "}
-          {String(projectData.length).padStart(2, "0")}
+          {String(featured.length).padStart(2, "0")}
         </span>
+      </div>
+
+      <div className="mt-16 border-t border-slate-800 pt-10">
+        <h3 className="text-xl font-semibold text-white">More projects</h3>
+        <ul className="mt-6 grid grid-cols-1 gap-x-10 gap-y-3 sm:grid-cols-2">
+          {others.map((project) => (
+            <li key={project.id}>
+              <a
+                href={`/projects/${getProjectSlug(project)}`}
+                className="group flex items-baseline justify-between gap-4 border-b border-slate-800 py-3 text-sm text-slate-300 transition-colors hover:text-sky-300"
+              >
+                <span className="line-clamp-1">{project.title}</span>
+                <span className="shrink-0 text-xs text-slate-500">
+                  {project.technologies.slice(0, 2).join(", ")}
+                </span>
+              </a>
+            </li>
+          ))}
+        </ul>
       </div>
     </section>
   );

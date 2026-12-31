@@ -78,9 +78,9 @@ export const projectData = [
   {
     id: 1,
     images: [iasc1],
-    title: "National Anti-Fraud & Response System",
+    title: "Financial Fraud Reporting & Response Platform",
     description:
-      "A cross-institutional platform for handling financial fraud reports in Indonesia. It supports report submission, verification, institutional coordination, and monitoring of fraud response activities.",
+      "A cross-institutional platform for handling financial fraud reports. It supports report submission, verification, institutional coordination, and monitoring of fraud response activities.",
 
     link: "",
 
@@ -132,7 +132,7 @@ export const projectData = [
     ],
 
     caseStudy: {
-      title: "National Anti-Fraud & Response System",
+      title: "Financial Fraud Reporting & Response Platform",
 
       summary:
         "A system analysis case study of a cross-institutional financial fraud reporting platform. The system supports report handling, information verification, institutional coordination, and operational monitoring through integrated workflows and data exchange.",
@@ -140,10 +140,10 @@ export const projectData = [
       category: "SYSTEM ANALYSIS CASE STUDY",
       status: "On Production",
       period: "2025 – Present",
-      role: "Project Lead, System Analyst",
+      role: "System Analyst & Main PIC (Project Assistant)",
 
       metadata: [
-        ["Team", "Cross-functional team"],
+        ["Team", "Main PIC & analyst (me), 2 developers, PM oversight"],
         [
           "Tools",
           "System Specifications, Mockups, ERD, Use Case Diagrams, Activity Diagrams, SQL, ETL",
@@ -178,15 +178,15 @@ export const projectData = [
       ],
 
       myContributions: [
-        "Requirement Analysis: Gathered and analyzed client requirements and translated business needs into system specifications.",
-        "UI/UX Mockup Design: Prepared interface mockups and coordinated design reviews and confirmation with the client.",
-        "System Documentation: Documented workflows, functional requirements, validations, and expected system behavior.",
-        "System Modeling: Prepared analysis artifacts, including ERDs, use case diagrams, and activity diagrams.",
-        "Development Coordination: Translated approved requirements into development tasks and communicated implementation expectations to developers.",
-        "API & Integration Documentation: Prepared API documentation and test scenarios to support implementation and integration.",
-        "Data Migration: Analyzed legacy and new database structures, prepared data mapping, and developed ETL queries for migration.",
-        "Data Reconciliation: Investigated SQL stored procedures and addressed dashboard calculation discrepancies identified during migration.",
-        "Testing & Deployment Support: Participated in SIT, UAT, security testing activities, go-live preparation, and post-launch maintenance support.",
+        "Legacy Data Migration: Mapped a legacy database to a significantly different new schema across about 10 tables and migrated about 700K records through ETL into staging tables, in two phases (master data first, then transactions), in about 6 hours. Results were validated by comparing record counts against the main tables.",
+        "Data Reconciliation: Traced dashboard stored procedure logic against the legacy system and its data structure, resolving numerous discrepancies so reported figures matched the old dashboard.",
+        "Single Metric Definition: Applied the dashboard's base conditions to the verification menu's data query, so total reports and listed records follow one definition.",
+        "Data-Layer Design: Added role-based, unit-level access filtering to report verification, and kept performance metrics in a dedicated stored procedure so the already heavy dashboard procedure carried no extra load.",
+        "Data Requests: Delivered direct-from-database extracts aligned with dashboard logic, so requesters' figures match the dashboard.",
+        "Requirement Analysis & Modeling: Gathered requirements and translated them into specifications, user stories, ERDs, use case and activity diagrams, with interface mockups reviewed with the client.",
+        "API & Integration Documentation: Documented REST APIs for mobile app consumption and wrote the integration scope document with activity diagrams and DFDs.",
+        "Development Coordination: Briefed two developers on approved requirements and clarified implementation questions.",
+        "Testing & Deployment Support: Supported SIT, UAT, security testing, and go-live preparation.",
       ],
 
       processSteps: [
@@ -240,7 +240,12 @@ export const projectData = [
         {
           title: "Reconcile Data After Migration",
           description:
-            "Data consistency and reporting results were investigated to identify and address discrepancies during migration and deployment preparation.",
+            "The legacy dashboard served as the reference for correctness: dashboard procedures were traced and adjusted until figures matched, and the same base conditions were applied to the verification menu so each metric has one definition.",
+        },
+        {
+          title: "Keep the Dashboard Procedure Light",
+          description:
+            "Performance metrics use a different data base from the dashboard, so they were placed in a dedicated stored procedure instead of adding load to the already heavy dashboard procedure.",
         },
       ],
 
@@ -318,12 +323,15 @@ export const projectData = [
         "A system analysis case study focused on integrating a standalone retirement management application into an existing enterprise Human Capital platform. The project involves business process analysis, database design, and cross-module data integration to support centralized retirement program management.",
 
       category: "SYSTEM ANALYSIS CASE STUDY",
-      status: "In Progress",
+      status: "On Production",
       period: "2026 – Present",
-      role: "Project Lead, System Analyst",
+      role: "System Analyst & Main PIC (Project Assistant)",
 
       metadata: [
-        ["Team", "Cross-functional team"],
+        [
+          "Team",
+          "Main PIC & analyst (me), 2 developers (backend, frontend), PM oversight",
+        ],
         [
           "Tools",
           "System Specifications, UI/UX Mockups, ERD, Database Design, Data Modeling, Database Views, SQL",
@@ -359,6 +367,8 @@ export const projectData = [
       ],
 
       myContributions: [
+        "Data Migration: Handled the full migration from an existing application, from data cleansing through import into the production database.",
+        "End-to-End Delivery: Acted as main PIC with two developers (backend, frontend), from requirements gathering through development, UAT, and production deployment.",
         "Requirement Gathering & Business Analysis: Gathered stakeholder requirements, analyzed existing business processes, and translated operational needs into functional specifications.",
         "UI/UX Mockup & Requirement Validation: Prepared interface mockups based on business requirements and coordinated design reviews with stakeholders before development.",
         "Database Design & Data Modeling: Designed database structures and entity relationships based on functional requirements and approved interface designs.",
@@ -490,10 +500,13 @@ export const projectData = [
       category: "SYSTEM ANALYSIS CASE STUDY",
       status: "On Production",
       period: "2026",
-      role: "Project Lead, System Analyst",
+      role: "Supporting Analyst (Project Assistant)",
 
       metadata: [
-        ["Team", "Cross-functional team"],
+        [
+          "Team",
+          "2 developer, 1 business analyst, project assistant (me), PM oversight",
+        ],
         [
           "Tools",
           "System Specifications, UI/UX Mockups, Use Case Diagrams, Activity Diagrams, Database Design, API Documentation",
@@ -528,6 +541,7 @@ export const projectData = [
       ],
 
       myContributions: [
+        "Process Digitization: Turned a manual, paper-based vendor assessment process into a fully system-based flow: elicited the needs, designed mockups, and directed the developer through implementation.",
         "Requirement Analysis: Gathered and analyzed stakeholder requirements and translated business needs into functional specifications.",
         "UI/UX Mockup & Requirement Validation: Prepared interface mockups and coordinated design reviews with stakeholders before development.",
         "System Documentation: Prepared system workflows, functional specifications, and supporting technical documentation.",
@@ -662,8 +676,11 @@ export const projectData = [
       period: "2025 – 2026",
 
       metadata: [
-        ["Role", "Project Lead, System Analyst"],
-        ["Team", "Cross-functional team"],
+        ["Role", "Supporting Analyst (Project Assistant)"],
+        [
+          "Team",
+          "2 developer, 1 business analyst, project assistant (me), PM oversight",
+        ],
         [
           "Tools",
           "System Specifications, UI/UX Mockups, Use Case Diagrams, Activity Diagrams, Database Design, API Documentation",
@@ -859,9 +876,9 @@ export const projectData = [
       category: "Web Application",
       status: "On Production",
       period: "2025 - 2026",
-      role: "Project Lead, System Analyst",
+      role: "System Analyst & Main PIC (Project Assistant)",
       metadata: [
-        ["Team", "Cross-functional team"],
+        ["Team", "Main PIC & analyst (me), 2 developer, PM oversight"],
         [
           "Tools",
           "System Specifications, UI/UX Mockups, Use Case Diagrams, Activity Diagrams, Database Design, API Documentation",
@@ -1057,10 +1074,10 @@ export const projectData = [
       category: "Web Application",
       status: "On Production",
       period: "2025 – 2026",
-      role: "Project Lead, System Analyst",
+      role: "System Analyst & Main PIC (Project Assistant)",
 
       metadata: [
-        ["Team", "Cross-functional team"],
+        ["Team", "Main PIC & analyst (me), 2 developers, PM oversight"],
         [
           "Tools",
           "System Specifications, UI/UX Mockups, Use Case Diagrams, Activity Diagrams, Database Design, API Documentation",
